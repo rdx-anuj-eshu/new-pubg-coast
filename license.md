@@ -197,6 +197,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*PUBG: BATTLEGROUNDS · Updated 2026-12-29 · Shared under the MIT License*
+*PUBG: BATTLEGROUNDS · Updated 2026-12-30 · Shared under the MIT License*
 
-<!-- rev 2026-12-29 -->
+<!-- rev 2026-12-30 -->
